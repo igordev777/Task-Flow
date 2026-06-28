@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Habit Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="aplicacao">
+    <section class="cartao">
+
+      <header class="cabecalho">
+        <p class="etiqueta">ROTINA DIÁRIA</p>
+        <h1>Habit Tracker</h1>
+        <p class="subtitulo">Crie hábitos e acompanhe seu progresso diário.</p>
+      </header>
+
+      <section class="area-adicionar">
+        <label for="inputHabito">Novo hábito</label>
+
+        <div class="grupo-input">
+          <input
+            id="inputHabito"
+            type="text"
+            placeholder="Ex.: Estudar JavaScript"
+            maxlength="50"
+          >
+
+          <button id="botaoAdicionar" type="button">
+            Adicionar
+          </button>
+        </div>
+      </section>
+
+      <section class="area-progresso">
+        <div class="topo-progresso">
+          <div>
+            <h2>Progresso de hoje</h2>
+            <p id="contadorHabitos">0 de 0 hábitos concluídos</p>
+          </div>
+
+          <button id="botaoResetar" type="button">
+            Resetar dia
+          </button>
+        </div>
+
+        <div
+          class="trilha-progresso"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <div id="barraProgresso" class="barra-progresso"></div>
+        </div>
+
+        <p id="porcentagemProgresso" class="porcentagem-progresso">
+          0% concluído
+        </p>
+      </section>
+
+      <section class="area-lista">
+        <h2>Meus hábitos</h2>
+
+        <ul id="listaHabitos" class="lista-habitos"></ul>
+
+        <p id="mensagemVazia" class="mensagem-vazia">
+          Nenhum hábito criado ainda. Adicione o seu primeiro hábito acima.
+        </p>
+      </section>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
